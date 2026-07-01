@@ -1,0 +1,8 @@
+{
+  "name": "Como Acumular Renda Extra",
+  "description": "Página de vendas de alta conversão para o método Como Acumular Renda Extra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
